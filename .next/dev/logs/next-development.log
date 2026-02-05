@@ -1,0 +1,213 @@
+[00:00:00.813] Server  LOG     ✓ Ready in 436ms
+[00:00:09.547] Server  ERROR   ⨯ ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:09.554] Server  ERROR   ⨯ ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/budgets/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:09.685] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.362] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.362] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.679] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.687] Server  ERROR   ⨯ ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/budgets/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.691] Server  ERROR   ⨯ ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.828] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.526] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.526] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/budgets/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:20.526] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:54.239] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+[00:04:04.067] Browser ERROR   ./lib/server/db.ts:1:1
+Module not found: Can't resolve '@prisma/client'
+> 1 | import { PrismaClient } from "@prisma/client";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };
+  4 |
+
+Import trace:
+  App Route:
+    ./lib/server/db.ts
+    ./app/api/transactions/route.ts
+
+https://nextjs.org/docs/messages/module-not-found

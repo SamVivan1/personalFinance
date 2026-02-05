@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///home/samvivan/Documents/personalFinance/lib/server/db.ts"],"sourcesContent":["import { PrismaClient } from \"@prisma/client\";\n\nconst globalForPrisma = globalThis as unknown as { prisma?: PrismaClient };\n\nexport const prisma =\n  globalForPrisma.prisma ??\n  new PrismaClient({\n    log: [\"error\", \"warn\"]\n  });\n\nif (process.env.NODE_ENV !== \"production\") {\n  globalForPrisma.prisma = prisma;\n}\n"],"names":[],"mappings":";;;;;;;;;;AAEA,MAAM,kBAAkB;AAEjB,MAAM,SACX,gBAAgB,MAAM,IACtB,IAAI,aAAa;IACf,KAAK;QAAC;QAAS;KAAO;AACxB;AAEF,wCAA2C;IACzC,gBAAgB,MAAM,GAAG;AAC3B"}},
+    {"offset": {"line": 70, "column": 0}, "map": {"version":3,"sources":["file:///home/samvivan/Documents/personalFinance/app/api/transactions/route.ts"],"sourcesContent":["import { NextResponse } from \"next/server\";\nimport { prisma } from \"@/lib/server/db\";\n\nexport async function GET() {\n  const transactions = await prisma.transaction.findMany({\n    orderBy: { createdAt: \"desc\" },\n    take: 100\n  });\n  return NextResponse.json({ transactions });\n}\n"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEO,eAAe;IACpB,MAAM,eAAe,MAAM,+HAAM,CAAC,WAAW,CAAC,QAAQ,CAAC;QACrD,SAAS;YAAE,WAAW;QAAO;QAC7B,MAAM;IACR;IACA,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE;IAAa;AAC1C"}}]
+}

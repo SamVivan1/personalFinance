@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/samvivan/Documents/personalFinance/components/PwaRegister.tsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect } from \"react\";\n\nexport default function PwaRegister() {\n  useEffect(() => {\n    if (\"serviceWorker\" in navigator) {\n      const register = async () => {\n        try {\n          await navigator.serviceWorker.register(\"/sw.js\");\n        } catch (error) {\n          console.warn(\"SW registration failed\", error);\n        }\n      };\n      register();\n    }\n  }, []);\n\n  return null;\n}\n"],"names":[],"mappings":";;;;AAEA;AAFA;;AAIe,SAAS;IACtB,IAAA,kNAAS,EAAC;QACR,IAAI,mBAAmB,WAAW;YAChC,MAAM,WAAW;gBACf,IAAI;oBACF,MAAM,UAAU,aAAa,CAAC,QAAQ,CAAC;gBACzC,EAAE,OAAO,OAAO;oBACd,QAAQ,IAAI,CAAC,0BAA0B;gBACzC;YACF;YACA;QACF;IACF,GAAG,EAAE;IAEL,OAAO;AACT"}}]
+}

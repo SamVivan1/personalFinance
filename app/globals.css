@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: radial-gradient(circle at top left, #fff8f0 0%, #f7f3ee 45%, #efe7dc 100%);
+  color: #111111;
+  min-height: 100vh;
+}
+
+main {
+  display: block;
+}
+
+::selection {
+  background: #c8ff4d;
+  color: #111111;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+}
